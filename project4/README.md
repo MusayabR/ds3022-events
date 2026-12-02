@@ -14,7 +14,7 @@ First clone the repository and set up the virtual environment.
     cd ds3022-events
     python3.12 -m venv .venv
     source .venv/bin/activate
-    pip install boto3 "moto[server]" chalice pytest requests
+    python -m pip install boto3 "moto[server]" chalice pytest requests
 
 Then open four terminals. In each one, go to ds3022-events and activate the virtual environment first.
 
@@ -42,7 +42,7 @@ Back in terminal 2, upload some files and run the check and the tests.
     python kit/doors.py normal
     python kit/check_project.py
     cd access-events
-    pytest -q
+    python -m pytest -q
     cd ..
 
 The Lambda terminal should print a REPORT line with status ok for each file. The check should show every live check as OK. The tests should say 14 passed.
@@ -167,7 +167,7 @@ GET /files returns 200, newest first.
 
 ## Tests
 
-Run them from access-events with pytest -q. The result is 14 passed. They run against moto in memory, so the four terminals are not needed.
+Run them from access-events with python -m pytest -q. The result is 14 passed. They run against moto in memory, so the four terminals are not needed.
 
 test_rules has seven cases, one for each rule. R5 has two cases, a time in the future and a time with no zone. Each reason must start with its rule number.
 

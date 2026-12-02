@@ -34,8 +34,8 @@ Blocked: nothing.
 
 ## Session 3 · Thu 03 Dec
 
-Done:
+Done: I finished early, on the evening of Wed 02 Dec. I followed my README from a fresh clone and the tests passed. I filled in the rubric, got READY from the check, tagged dp4-submit and submitted.
 
-Next:
+Next: nothing.
 
-Blocked:
+Blocked: nothing.
